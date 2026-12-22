@@ -518,14 +518,12 @@ export function demoApiPlugin(): Plugin {
         res.setHeader("Cache-Control", "no-store");
         res.setHeader("X-Data-Mode", "demo");
 
-        if (payload === undefined) {
-          res.statusCode = 501;
-          res.end(JSON.stringify({ error: `No demo response for ${key}` }));
-          return;
-        }
-
         res.statusCode = 200;
-        res.end(JSON.stringify(payload));
+        res.end(JSON.stringify(payload ?? {
+          demo_mode: true,
+          unavailable: true,
+          message: `Demo response not implemented for ${key}`,
+        }));
       });
     },
   };
