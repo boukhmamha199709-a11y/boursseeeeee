@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "name": "market-pulse",
+  "builds": [
+    {
+      "src": "mp/artifacts/market-pulse/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist/public",
+        "env": {
+          "PORT": "3000",
+          "BASE_PATH": "/"
+        }
+      }
+    },
+    {
+      "src": "mp/artifacts/api-server/src/index.ts",
+      "use": "@vercel/node",
+      "config": {
+        "includeFiles": ["mp/artifacts/api-server/dist/**"]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/mp/artifacts/api-server/src/index.ts"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/mp/artifacts/market-pulse/dist/public/$1"
+    }
+  ],
+  "env": {
+    "PORT": "3000",
+    "BASE_PATH": "/",
+    "API_MODE": "live"
+  }
+}

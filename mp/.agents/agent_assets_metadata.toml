@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "zAmjQZJg0Ozgbgmf5vgFq"
+uri = "file://market-pulse-backup.tar.gz"
+type = "unspecified"
+title = "Market Pulse — نسخة احتياطية كاملة"

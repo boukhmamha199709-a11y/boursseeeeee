@@ -1,0 +1,294 @@
+🧠 الطبقة 0 — Macro Narrative Engine
+🎯 الوظيفة:
+
+تحديد “قصة الذهب” الحالية.
+
+📌 الأسئلة:
+هل العالم في Fear Mode؟
+هل الفيدرالي متشدد أم متساهل؟
+هل التضخم يرتفع؟
+هل السيولة العالمية تتوسع؟
+🛠 الأدوات:
+Economic Calendar
+CME FedWatch
+Bloomberg
+Reuters
+TradingEconomics
+🔍 المكونات:
+CPI
+PCE
+NFP
+FOMC
+Geopolitics
+Recession Risk
+💵 الطبقة 1 — Dollar & Yield Engine
+🎯 الوظيفة:
+
+قياس الضغط الحقيقي على الذهب.
+
+🛠 الأدوات:
+DXY
+US10Y
+US02Y
+Real Yields (TIPS)
+MOVE Index
+🔍 المكونات:
+Dollar Strength
+Bond Yields
+Real Rates
+Treasury Volatility
+📌 القاعدة:
+DXY ↓ + Real Yields ↓
+
+→ Gold Bullish
+
+🌍 الطبقة 2 — Global Liquidity Engine
+🎯 الوظيفة:
+
+قياس وقود السوق العالمي.
+
+🛠 الأدوات:
+Fed Balance Sheet
+M2
+Reverse Repo
+QT/QE Tracker
+Global Liquidity Index
+🔍 المكونات:
+Dollar Liquidity
+Central Bank Liquidity
+Credit Expansion
+Monetary Tightening
+🌪 الطبقة 3 — Volatility Regime
+🎯 الوظيفة:
+
+هل البيئة تسمح بحركة قوية؟
+
+🛠 الأدوات:
+GVZ (Gold VIX)
+ATR
+Implied Volatility
+Vol Surface
+Skew
+🔍 المكونات:
+Compression
+Expansion
+Panic Volatility
+Dealer Hedging Pressure
+🧨 الطبقة 4 — Gold Options Flow
+🎯 الوظيفة:
+
+فهم تمركز السوق والتحوط.
+
+🛠 الأدوات:
+CME Gold Options
+Open Interest
+Gamma Exposure
+Dealer Positioning
+🔍 المكونات:
+Gamma Flip
+Call Wall
+Put Wall
+Large OI Nodes
+Vanna
+Charm
+🧲 الطبقة 5 — Liquidity & Order Flow
+🎯 الوظيفة:
+
+قراءة نية المال الحقيقي.
+
+🛠 الأدوات:
+Bookmap
+Footprint
+DOM
+ATAS
+Sierra Chart
+Quantower
+🔍 المكونات:
+Delta
+Cumulative Delta
+Absorption
+Icebergs
+Liquidity Sweeps
+Aggressive Buyers/Sellers
+📌 أهم إشارات المؤسسة:
+🔥 Bullish:
+Sweep Low
+Absorption
+Positive Delta Divergence
+💣 الطبقة 6 — Structural Levels Engine
+🎯 الوظيفة:
+
+تحديد مناطق المؤسسات.
+
+🛠 الأدوات:
+VWAP
+Volume Profile
+Market Profile
+Session Levels
+🔍 المكونات:
+VWAPs:
+Daily VWAP
+Weekly VWAP
+Monthly VWAP
+Volume Profile:
+POC
+VAH
+VAL
+HVN
+LVN
+مستويات إضافية:
+Previous Day High/Low
+Weekly High/Low
+COMEX Open
+London Open
+NY Open
+🧩 الطبقة 7 — Positioning Engine
+🎯 الوظيفة:
+
+معرفة من يحمل الذهب.
+
+🛠 الأدوات:
+COT Report
+GLD Holdings
+ETF Flows
+Hedge Fund Positioning
+🔍 المكونات:
+Commercial Hedgers
+Managed Money
+Large Speculators
+ETF Demand
+🏦 الطبقة 8 — Central Bank Flow
+🎯 الوظيفة:
+
+تتبع الطلب السيادي الحقيقي.
+
+🛠 الأدوات:
+World Gold Council
+IMF Data
+BIS Reports
+🔍 المكونات:
+China Gold Buying
+Russia Reserves
+Central Bank Accumulation
+De-dollarization
+🌑 الطبقة 9 — Physical vs Paper Gold
+🎯 الوظيفة:
+
+تمييز المضاربة عن الطلب الحقيقي.
+
+🛠 الأدوات:
+COMEX Delivery
+LBMA
+GLD Inventory
+Physical Premiums
+🔍 المكونات:
+Physical Demand
+Futures Speculation
+Delivery Stress
+Vault Flows
+⚠️ الطبقة 10 — Crisis & Stress Engine
+🎯 الوظيفة:
+
+قياس خوف النظام المالي.
+
+🛠 الأدوات:
+CDS Spreads
+Credit Spreads
+FRA/OIS
+Banking Stress Indicators
+🔍 المكونات:
+Liquidity Crisis
+Banking Fear
+Counterparty Risk
+🛢 الطبقة 11 — Commodity Correlation Matrix
+🎯 الوظيفة:
+
+ربط الذهب بباقي السلع.
+
+🛠 الأدوات:
+Correlation Models
+Relative Strength
+🔍 المكونات:
+Silver
+Oil
+Copper
+Platinum
+Natural Gas
+🤖 الطبقة 12 — CTA & Quant Flow
+🎯 الوظيفة:
+
+فهم التدفقات الآلية.
+
+🛠 الأدوات:
+CTA Models
+Momentum Systems
+Trend Engines
+Quant Signals
+🔍 المكونات:
+Trend Following
+Momentum Buying
+Forced Liquidation
+Systematic Positioning
+🕰 الطبقة 13 — Time & Session Control
+🎯 الوظيفة:
+
+معرفة متى تتحرك السيولة.
+
+🛠 الأدوات:
+Session Timing
+Economic Calendar
+Volatility Clock
+🔍 المكونات:
+London Open
+NY Open
+COMEX Open
+Power Hour
+Data Releases
+⚡️ الطبقة 14 — Execution Layer
+🎯 الوظيفة:
+
+التنفيذ الاحترافي.
+
+🛠 الأدوات:
+DOM
+Iceberg Detection
+VWAP Algo
+Smart Routing
+🔍 المكونات:
+Hidden Liquidity
+Queue Position
+Execution Speed
+Slippage Control
+🧠 الطبقة 15 — Sentiment Engine
+🎯 الوظيفة:
+
+قياس المزاج النفسي للسوق.
+
+🛠 الأدوات:
+Put/Call Ratio
+Sentiment Surveys
+Retail Positioning
+News Sentiment AI
+🔍 المكونات:
+Fear
+Greed
+Crowded Trades
+Positioning Extremes
+🔥 أفضل الأدوات الاحترافية للذهب
+المجال  الأدوات
+Order Flow  Bookmap, ATAS, Sierra Chart, Quantower
+Macro  Bloomberg, Reuters, Koyfin
+Options  CME Data, SpotGamma
+Structural  TradingView, Sierra Chart
+Positioning  COT, Barchart
+Liquidity  Rithmic, CQG
+Quant  Python, MATLAB
+🎯 النموذج المؤسسي الكامل للدخول Long على الذهب
+المؤسسة تبحث عن:
+1.
+
+DXY ضعيف
+
+2.
+
+Real Yields هابطة
