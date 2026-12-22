@@ -519,11 +519,45 @@ export function demoApiPlugin(): Plugin {
         res.setHeader("X-Data-Mode", "demo");
 
         res.statusCode = 200;
-        res.end(JSON.stringify(payload ?? {
+        let fallbackPayload: unknown = {
           demo_mode: true,
           unavailable: true,
           message: `Demo response not implemented for ${key}`,
-        }));
+        };
+        if (requestUrl.pathname.includes("/decisions/") && requestUrl.pathname.endsWith("/latest")) {
+          fallbackPayload = {
+            decision: "WAIT",
+            direction: "NEUTRAL",
+            instrument: "Demo",
+            scenario: "DEMO",
+            data_quality: { status: "DEMO" },
+            event_gate: { status: "DEMO" },
+            provenance: { provider_id: "demo", observation_type: "simulated", data_mode: "demo", as_of: new Date().toISOString() },
+          };
+        } else if (requestUrl.pathname === "/api/quant/state") {
+          const symbolState = {
+            session: "demo",
+            spot: null,
+            vwap: null,
+            poc: null,
+            vah: null,
+            val: null,
+            cvd: null,
+            bar_delta: null,
+            latest_block: null,
+            gex: null,
+            options: null,
+          };
+          fallbackPayload = {
+            updated_at: new Date().toISOString(),
+            health: { SIP: { status: "demo" }, OPRA: { status: "demo" } },
+            symbols: { SPY: symbolState, QQQ: { ...symbolState }, IWM: { ...symbolState } },
+            breadth: {},
+            macro: {},
+            demo_mode: true,
+          };
+        }
+        res.end(JSON.stringify(payload ?? fallbackPayload));
       });
     },
   };
