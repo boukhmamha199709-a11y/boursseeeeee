@@ -79,6 +79,15 @@ wheels/
 .installed.cfg
 *.egg
 
+# Source workspace libraries and frontend utility modules
+!lib/
+!lib/**
+!artifacts/*/src/lib/
+!artifacts/*/src/lib/**
+lib/**/node_modules/
+lib/**/dist/
+*.tsbuildinfo
+
 # Coverage
 .coverage
 htmlcov/
