@@ -42,7 +42,7 @@ const replitPlugins =
     : [];
 
 export default defineConfig(({ command }) => {
-  const demoApiEnabled = command === "serve" && process.env.API_MODE !== "live";
+  const demoApiEnabled = process.env.API_MODE !== "live";
 
   return {
     base: basePath,

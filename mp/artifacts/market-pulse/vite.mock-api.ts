@@ -283,7 +283,7 @@ const demoNasdaqData = {
   demo_mode: true,
 };
 
-const responses: Record<string, unknown> = {
+export const responses: Record<string, unknown> = {
   "GET /api/market/data": demoMarketData,
   "GET /api/nasdaq/data": demoNasdaqData,
   "GET /api/spx/data": {
