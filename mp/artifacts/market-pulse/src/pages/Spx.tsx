@@ -217,13 +217,13 @@ export default function Spx() {
     return () => window.clearInterval(timer);
   }, [fetchAll]);
 
-  const liveSpxPrice = streamQuotes["^GSPC"]?.price ?? data?.spx.price ?? 0;
-  const liveEsPrice = streamQuotes["ES=F"]?.price ?? data?.futures_es.price ?? null;
-  const liveVixPrice = streamQuotes["^VIX"]?.price ?? data?.vix.price ?? null;
+  const liveSpxPrice = streamQuotes["^GSPC"]?.price ?? data?.spx?.price ?? 0;
+  const liveEsPrice = streamQuotes["ES=F"]?.price ?? data?.futures_es?.price ?? null;
+  const liveVixPrice = streamQuotes["^VIX"]?.price ?? data?.vix?.price ?? null;
 
   const sipHealth = data?.quant_health?.sip;
   const opraHealth = data?.quant_health?.opra;
-  const gexInfo = data?.spy.quant?.gex;
+  const gexInfo = data?.spy?.quant?.gex;
   const gexAge = Date.now() - Date.parse(gexInfo?.timestamp ?? "");
   const gexActive = gexInfo?.source === "OPRA" && gexAge >= 0 && gexAge <= 180_000;
 

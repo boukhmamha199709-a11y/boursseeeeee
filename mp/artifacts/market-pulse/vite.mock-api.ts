@@ -288,7 +288,7 @@ const responses: Record<string, unknown> = {
   "GET /api/nasdaq/data": demoNasdaqData,
   "GET /api/spx/data": {
     ...demoNasdaqData,
-    nasdaq: { price: 5_200, change: 12.5, change_pct: 0.24, volume: 4_500_000_000 },
+    spx: { price: 5_200, change: 12.5, change_pct: 0.24, volume: 4_500_000_000 },
     futures_es: { price: 5_210, change_pct: 0.24 },
     spy: { price: 518.5, change_pct: 0.24, quant: null },
     rsp: { price: 5_200, change_pct: 0.24, spread_vs_spy: 0.15 },
